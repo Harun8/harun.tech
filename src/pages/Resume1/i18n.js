@@ -55,8 +55,8 @@ export const translations = {
       "Participated in integrating sensor data through the Danish Environmental Portal's IoT platform, helping Banedanmark improve railway monitoring.",
 
     // Experience periods
-    expPeriod0: 'Nov 2025\u2013Present',
-    expPeriod1: 'Feb 2025\u2013Present',
+    expPeriod0: 'Nov 2025\u2013Jun 2026',
+    expPeriod1: 'Feb 2025\u2013Jun 2026',
     expPeriod2: 'Aug 2025 - Nov 2025',
     expPeriod3: 'Feb 2025\u2013Nov 2025',
     expPeriod4: 'Jun 2023\u2013Dec 2024',
@@ -138,8 +138,8 @@ export const translations = {
       'Deltog i integrationen af sensordata gennem Milj\u00f8portalen, den danske IoT-platform, for at hj\u00e6lpe Banedanmark med at forbedre jernbaneoverv\u00e5gningen.',
 
     // Experience periods
-    expPeriod0: 'Nov 2025\u2013Nu',
-    expPeriod1: 'Feb 2025\u2013Nu',
+    expPeriod0: 'Nov 2025\u2013Jun 2026',
+    expPeriod1: 'Feb 2025\u2013Jun 2026',
     expPeriod2: 'Aug 2025 - Nov 2025',
     expPeriod3: 'Feb 2025\u2013Nov 2025',
     expPeriod4: 'Jun 2023\u2013Dec 2024',
