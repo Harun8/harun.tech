@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Tid app icon</title>
+  <desc>A warm ivory abstract lowercase t on a solid vermilion field.</desc>
+  <rect width="1024" height="1024" fill="#BE2D22"/>
+  <rect x="429" y="192" width="166" height="641" rx="83" fill="#F7E9D6"/>
+  <rect x="277" y="378" width="470" height="131" rx="65.5" fill="#F7E9D6"/>
+  <circle cx="595" cy="328" r="50" fill="#BE2D22"/>
+</svg>

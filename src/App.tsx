@@ -13,6 +13,7 @@ import CleverCost from './pages/projects/CleverCost'
 import WordWorks from './pages/projects/WordWorks'
 import Dovento from './pages/projects/Dovento'
 import Klimator from './pages/projects/Klimator'
+import Tid from './pages/projects/Tid'
 
 const Resume1 = lazy(() => import('./pages/Resume1'))
 
@@ -41,6 +42,7 @@ export default function App() {
         <Route path="/projects/wordworks" element={<WordWorks />} />
         <Route path="/projects/dovento" element={<Dovento />} />
         <Route path="/projects/klimator" element={<Klimator />} />
+        <Route path="/projects/tid" element={<Tid />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
       {import.meta.env.DEV && <Agentation endpoint="http://localhost:4747" />}
