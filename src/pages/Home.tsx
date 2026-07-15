@@ -7,6 +7,7 @@ type Mode = 'personal' | 'work'
 const MODE_KEY = 'harun-home-project-mode'
 
 const personal: Item[] = [
+  { to: '/projects/tid', label: 'tid' },
   { to: '/projects/askpdfs', label: 'askpdfs.io' },
   { to: '/projects/billigbid', label: 'billigbid' },
   { to: '/projects/veya', label: 'veya' },
