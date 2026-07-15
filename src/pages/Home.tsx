@@ -7,11 +7,11 @@ type Mode = 'personal' | 'work'
 const MODE_KEY = 'harun-home-project-mode'
 
 const personal: Item[] = [
-  { to: '/projects/tid', label: 'tid' },
   { to: '/projects/askpdfs', label: 'askpdfs.io' },
   { to: '/projects/billigbid', label: 'billigbid' },
   { to: '/projects/veya', label: 'veya' },
   { to: '/projects/dagensland', label: 'dagensland.dk' },
+  { to: '/projects/tid', label: 'tid' },
   { to: '/projects/exifm', label: 'exifm' },
   { to: '/projects/deepcast', label: 'deepcast' },
   { to: '/resume', label: 'resume', external: true },
