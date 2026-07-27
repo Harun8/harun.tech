@@ -103,8 +103,8 @@ export default function Billigbid() {
 
       <div className="title">
         <h1>billigbid</h1>
-        <a className="live" href="https://apps.apple.com/us/app/billigbid/id6756362285" target="_blank" rel="noreferrer">
-          app store →
+        <a className="live" href="https://billigbid.dk" target="_blank" rel="noreferrer">
+          see it live →
         </a>
       </div>
       <p className="lede">A Danish food-waste app on iOS that helps people find discounted groceries before they're thrown out. Built for people who have a hard time making ends meet.</p>
