@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
 
-type Item = { to: string; label: string; external?: boolean }
+type Item = { to: string; label: string }
 type Mode = 'personal' | 'work'
 
 const MODE_KEY = 'harun-home-project-mode'
@@ -14,15 +14,11 @@ const personal: Item[] = [
   { to: '/projects/tid', label: 'tid' },
   { to: '/projects/exifm', label: 'exifm' },
   { to: '/projects/deepcast', label: 'deepcast' },
-  { to: '/resume', label: 'resume', external: true },
 ]
 
 const work: Item[] = [
   { to: '/projects/abion', label: 'abion it' },
   { to: '/projects/clevercost', label: 'clevercost' },
-  { to: '/projects/wordworks', label: 'wordworks' },
-  { to: '/projects/dovento', label: 'dovento' },
-  { to: '/projects/klimator', label: 'klimator' },
 ]
 
 const styles = `
@@ -168,10 +164,7 @@ export default function Home() {
         <ul>
           {items.map((item) => (
             <li key={item.to}>
-              {item.external
-                ? <a href={item.to}>{item.label}</a>
-                : <Link to={item.to}>{item.label}</Link>
-              }
+              <Link to={item.to}>{item.label}</Link>
             </li>
           ))}
         </ul>
