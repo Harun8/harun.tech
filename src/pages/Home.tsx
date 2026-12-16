@@ -236,7 +236,7 @@ export default function Home() {
               </div>
               <div className="metrics words">
                 <div><b><span data-l="da">Teknik</span><span data-l="en">Engineering</span></b><span data-l="da">Hele stakken, fra server til app</span><span data-l="en">The whole stack, from server to app</span></div>
-                <div><b>Produkt</b><span data-l="da">Brugerfotos, events og gemte butikker</span><span data-l="en">User photos, events and saved shops</span></div>
+                <div><b><span data-l="da">Produkt</span><span data-l="en">Product</span></b><span data-l="da">Brugerfotos, events og gemte butikker</span><span data-l="en">User photos, events and saved shops</span></div>
                 <div><b>Design</b><span data-l="da">Hele appen, skærm for skærm</span><span data-l="en">The whole app, screen by screen</span></div>
               </div>
             </div>
