@@ -6,15 +6,8 @@
   --ui-bg:#FFFFFF; --ui-fg:#17191C; --ui-mute:#5A6068; --ui-line:#E3E5E8; --ui-red:#C4231B; --ui-redbg:#FCEDEB;
   --font:"Mona Sans","Helvetica Neue",Helvetica,Arial,sans-serif;
   --wrap:1180px;
+  color-scheme:light;
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0E0F11; --fg:#ECEDEF; --mute:#A0A6AE; --line:#25272B; --soft:#17181B;
-  --plate-g:#2B1D1C; --plate-s:#29231D; --plate-c:#18202D; --plate-m:#1C2219; --plate-bb:#16241A; --plate-dl:#26231D;
-  --ink-c:#C9D8F2; --red:#FF6B61; color-scheme:dark }}
-:root[data-theme="dark"]{
-  --bg:#0E0F11; --fg:#ECEDEF; --mute:#A0A6AE; --line:#25272B; --soft:#17181B;
-  --plate-g:#2B1D1C; --plate-s:#29231D; --plate-c:#18202D; --plate-m:#1C2219; --plate-bb:#16241A; --plate-dl:#26231D;
-  --ink-c:#C9D8F2; --red:#FF6B61; color-scheme:dark }
 
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;
