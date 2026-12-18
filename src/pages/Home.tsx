@@ -164,7 +164,7 @@ export default function Home() {
           <article className="case">
             <div className="plate c">
               <div>
-                <p className="big num"><span data-l="da">4,19 mia.</span><span data-l="en">4.19 billion</span><small data-l="da">tegn fra byrådenes dagsordener, fra 2022 til i dag, i ét feed, som assistenter kan læse.</small><small data-l="en">characters of council agendas, from 2022 until today, in one feed that assistants can read.</small></p>
+                <p className="big num"><span data-l="da">9,7 mia.</span><span data-l="en">9.7 billion</span><small data-l="da">tegn fra byrådenes dagsordener, referater og bilag, fra 2022 til i dag, i ét feed, som assistenter kan læse.</small><small data-l="en">characters of council agendas, minutes and attachments, from 2022 until today, in one feed that assistants can read.</small></p>
                 <div className="dots" role="img" data-da-label="98 felter, ét for hver kommune i Danmark" data-en-label="98 squares, one for each municipality in Denmark" aria-label="98 felter, ét for hver kommune i Danmark">
                   <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
                 </div>
@@ -179,8 +179,8 @@ export default function Home() {
                 <p className="what" data-l="en">I built a pipeline that collects the agendas from all 98 municipalities in one place. That lets the assistants in Promte answer what the councils have decided.</p>
               </div>
               <div className="metrics">
-                <div><b><span data-l="da">681.482</span><span data-l="en">681,482</span></b><span data-l="da">dagsordenpunkter</span><span data-l="en">agenda items</span></div>
-                <div><b><span data-l="da">61.816</span><span data-l="en">61,816</span></b><span data-l="da">møder</span><span data-l="en">meetings</span></div>
+                <div><b><span data-l="da">702.000+</span><span data-l="en">702,000+</span></b><span data-l="da">dagsordenpunkter</span><span data-l="en">agenda items</span></div>
+                <div><b><span data-l="da">63.400+</span><span data-l="en">63,400+</span></b><span data-l="da">møder</span><span data-l="en">meetings</span></div>
                 <div><b>98 / 98</b><span data-l="da">kommuner dækket</span><span data-l="en">municipalities covered</span></div>
               </div>
             </div>
